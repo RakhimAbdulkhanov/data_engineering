@@ -1,0 +1,41 @@
+{
+  "retrieved_at": "2026-11-04T17:36:50.392607+00:00",
+  "rate_date": "20261104",
+  "api_url": "https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?date=20261104&json",
+  "sources": [
+    {
+      "url": "https://books.toscrape.com/",
+      "file": "page_000.html"
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/category/books/travel_2/index.html",
+      "file": "page_001.html"
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html",
+      "file": "page_002.html"
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/category/books/mystery_3/page-2.html",
+      "file": "page_003.html"
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html",
+      "file": "page_004.html"
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/category/books/historical-fiction_4/page-2.html",
+      "file": "page_005.html"
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/category/books/science-fiction_16/index.html",
+      "file": "page_006.html"
+    }
+  ],
+  "selection": [
+    "Travel",
+    "Mystery",
+    "Historical Fiction",
+    "Science Fiction"
+  ]
+}

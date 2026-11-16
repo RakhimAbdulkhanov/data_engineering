@@ -12,6 +12,7 @@ __pycache__/
 *.py[cod]
 *$py.class
 *.ipynb_checkpoints/
+.pytest_cache/
 .venv/
 env/
 venv/
@@ -23,3 +24,7 @@ tasks/
 reference/
 guides/
 *conspect*
+.local_workflow/
+processed/
+sales_dwh.db
+airflow_home/
