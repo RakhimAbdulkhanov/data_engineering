@@ -28,3 +28,4 @@ guides/
 processed/
 sales_dwh.db
 airflow_home/
+individual_task/data/
